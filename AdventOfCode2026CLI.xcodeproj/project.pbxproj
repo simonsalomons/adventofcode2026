@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 110;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -11,12 +11,21 @@
 		F496BEA42D036EA900D56C51 /* Inputs.bundle in CopyFiles */ = {isa = PBXBuildFile; fileRef = F496BEA02D036EA200D56C51 /* Inputs.bundle */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		F405397230BEF4F60062F249 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F496BE782D036ADB00D56C51 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F496BE9F2D036EA200D56C51;
+			remoteInfo = Inputs;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXCopyFilesBuildPhase section */
 		F496BE7E2D036ADB00D56C51 /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
 			dstPath = /usr/share/man/man1/;
-			dstSubfolderSpec = 0;
+			dstSubfolder = None;
 			files = (
 				F496BEA42D036EA900D56C51 /* Inputs.bundle in CopyFiles */,
 			);
@@ -30,12 +39,10 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		F47FBB542EE476B000E01E42 /* Exceptions for "AdventOfCode2026CLI" folder in "Inputs" target */ = {
+		F405397130BEF4C90062F249 /* Exceptions for "AdventOfCode2026CLI" folder in "Inputs" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				Resources/input9.txt,
-				Resources/input10.txt,
-				Resources/input11.txt,
+				Resources/input1.txt,
 			);
 			target = F496BE9F2D036EA200D56C51 /* Inputs */;
 		};
@@ -45,7 +52,7 @@
 		F496BE822D036ADB00D56C51 /* AdventOfCode2026CLI */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				F47FBB542EE476B000E01E42 /* Exceptions for "AdventOfCode2026CLI" folder in "Inputs" target */,
+				F405397130BEF4C90062F249 /* Exceptions for "AdventOfCode2026CLI" folder in "Inputs" target */,
 			);
 			path = AdventOfCode2026CLI;
 			sourceTree = "<group>";
@@ -55,18 +62,14 @@
 /* Begin PBXFrameworksBuildPhase section */
 		F496BE7D2D036ADB00D56C51 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 				F443E8BB2EEAED000021034C /* SwiftZ3 in Frameworks */,
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		F496BE9D2D036EA200D56C51 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
@@ -102,6 +105,7 @@
 			buildRules = (
 			);
 			dependencies = (
+				F405397330BEF4F60062F249 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				F496BE822D036ADB00D56C51 /* AdventOfCode2026CLI */,
@@ -124,11 +128,7 @@
 			);
 			buildRules = (
 			);
-			dependencies = (
-			);
 			name = Inputs;
-			packageProductDependencies = (
-			);
 			productName = Inputs;
 			productReference = F496BEA02D036EA200D56C51 /* Inputs.bundle */;
 			productType = "com.apple.product-type.bundle";
@@ -141,7 +141,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1610;
-				LastUpgradeCheck = 1610;
+				LastUpgradeCheck = 2720;
 				TargetAttributes = {
 					F496BE7F2D036ADB00D56C51 = {
 						CreatedOnToolsVersion = 16.1;
@@ -164,7 +164,7 @@
 			packageReferences = (
 				F443E8B92EEAED000021034C /* XCRemoteSwiftPackageReference "swift-z3" */,
 			);
-			preferredProjectObjectVersion = 77;
+			preferredProjectObjectVersion = 110;
 			productRefGroup = F496BE812D036ADB00D56C51 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -178,32 +178,34 @@
 /* Begin PBXResourcesBuildPhase section */
 		F496BE9E2D036EA200D56C51 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		F496BE7C2D036ADB00D56C51 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		F496BE9C2D036EA200D56C51 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		F405397330BEF4F60062F249 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F496BE9F2D036EA200D56C51 /* Inputs */;
+			targetProxy = F405397230BEF4F60062F249 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
-		F496BE852D036ADB00D56C51 /* Debug */ = {
+		F496BE852D036ADB00D56C51 /* Debug configuration for PBXProject "AdventOfCode2026CLI" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -237,7 +239,9 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = X3FP6E973P;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -261,12 +265,13 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
 		};
-		F496BE862D036ADB00D56C51 /* Release */ = {
+		F496BE862D036ADB00D56C51 /* Release configuration for PBXProject "AdventOfCode2026CLI" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -300,7 +305,9 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = X3FP6E973P;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -317,16 +324,17 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 			};
 			name = Release;
 		};
-		F496BE882D036ADB00D56C51 /* Debug */ = {
+		F496BE882D036ADB00D56C51 /* Debug configuration for PBXNativeTarget "AdventOfCode2026CLI" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = X3FP6E973P;
+				DEAD_CODE_STRIPPING = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = be.smongo.aoc24;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -334,12 +342,12 @@
 			};
 			name = Debug;
 		};
-		F496BE892D036ADB00D56C51 /* Release */ = {
+		F496BE892D036ADB00D56C51 /* Release configuration for PBXNativeTarget "AdventOfCode2026CLI" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = X3FP6E973P;
+				DEAD_CODE_STRIPPING = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = be.smongo.aoc24;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -347,14 +355,14 @@
 			};
 			name = Release;
 		};
-		F496BEA22D036EA200D56C51 /* Debug */ = {
+		F496BEA22D036EA200D56C51 /* Debug configuration for PBXNativeTarget "Inputs" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = X3FP6E973P;
+				DEAD_CODE_STRIPPING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSPrincipalClass = "";
@@ -370,14 +378,14 @@
 			};
 			name = Debug;
 		};
-		F496BEA32D036EA200D56C51 /* Release */ = {
+		F496BEA32D036EA200D56C51 /* Release configuration for PBXNativeTarget "Inputs" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = X3FP6E973P;
+				DEAD_CODE_STRIPPING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSPrincipalClass = "";
@@ -398,28 +406,25 @@
 		F496BE7B2D036ADB00D56C51 /* Build configuration list for PBXProject "AdventOfCode2026CLI" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F496BE852D036ADB00D56C51 /* Debug */,
-				F496BE862D036ADB00D56C51 /* Release */,
+				F496BE852D036ADB00D56C51 /* Debug configuration for PBXProject "AdventOfCode2026CLI" */,
+				F496BE862D036ADB00D56C51 /* Release configuration for PBXProject "AdventOfCode2026CLI" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 		F496BE872D036ADB00D56C51 /* Build configuration list for PBXNativeTarget "AdventOfCode2026CLI" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F496BE882D036ADB00D56C51 /* Debug */,
-				F496BE892D036ADB00D56C51 /* Release */,
+				F496BE882D036ADB00D56C51 /* Debug configuration for PBXNativeTarget "AdventOfCode2026CLI" */,
+				F496BE892D036ADB00D56C51 /* Release configuration for PBXNativeTarget "AdventOfCode2026CLI" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 		F496BEA12D036EA200D56C51 /* Build configuration list for PBXNativeTarget "Inputs" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F496BEA22D036EA200D56C51 /* Debug */,
-				F496BEA32D036EA200D56C51 /* Release */,
+				F496BEA22D036EA200D56C51 /* Debug configuration for PBXNativeTarget "Inputs" */,
+				F496BEA32D036EA200D56C51 /* Release configuration for PBXNativeTarget "Inputs" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */

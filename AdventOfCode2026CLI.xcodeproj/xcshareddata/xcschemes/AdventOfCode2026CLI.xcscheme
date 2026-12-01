@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1610"
+   LastUpgradeVersion = "2720"
    version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -16,9 +16,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "F496BE7F2D036ADB00D56C51"
-               BuildableName = "AdventOfCode2025CLI"
-               BlueprintName = "AdventOfCode2025CLI"
-               ReferencedContainer = "container:AdventOfCode2025CLI.xcodeproj">
+               BuildableName = "AdventOfCode2026CLI"
+               ReferencedContainer = "container:AdventOfCode2026CLI.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -40,15 +39,15 @@
       debugDocumentVersioning = "YES"
       debugServiceExtension = "internal"
       allowLocationSimulation = "YES"
-      viewDebuggingEnabled = "No">
+      viewDebuggingEnabled = "No"
+      queueDebuggingEnabled = "No">
       <BuildableProductRunnable
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "F496BE7F2D036ADB00D56C51"
-            BuildableName = "AdventOfCode2025CLI"
-            BlueprintName = "AdventOfCode2025CLI"
-            ReferencedContainer = "container:AdventOfCode2025CLI.xcodeproj">
+            BuildableName = "AdventOfCode2026CLI"
+            ReferencedContainer = "container:AdventOfCode2026CLI.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -58,15 +57,15 @@
       savedToolIdentifier = ""
       useCustomWorkingDirectory = "NO"
       debugDocumentVersioning = "YES">
-      <MacroExpansion>
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "F496BE7F2D036ADB00D56C51"
-            BuildableName = "AdventOfCode2025CLI"
-            BlueprintName = "AdventOfCode2025CLI"
-            ReferencedContainer = "container:AdventOfCode2025CLI.xcodeproj">
+            BuildableName = "AdventOfCode2026CLI"
+            ReferencedContainer = "container:AdventOfCode2026CLI.xcodeproj">
          </BuildableReference>
-      </MacroExpansion>
+      </BuildableProductRunnable>
    </ProfileAction>
    <AnalyzeAction
       buildConfiguration = "Debug">
