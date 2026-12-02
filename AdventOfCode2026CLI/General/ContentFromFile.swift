@@ -8,9 +8,26 @@
 import Foundation
 
 func content(file: String) -> String {
-    let dir = URL(fileURLWithPath: FileManager.default.currentDirectoryPath)
-    let bundleUrl = URL(fileURLWithPath: "Inputs.bundle", relativeTo: dir)
-    let bundle = Bundle(url: bundleUrl)
-    let fileURL = bundle!.url(forResource: file, withExtension: "txt")!
-    return try! String(contentsOf: fileURL, encoding: .utf8)
+    guard let executableURL = Bundle.main.executableURL else {
+        fatalError("Unable to locate the executable")
+    }
+
+    let bundleURL = executableURL
+        .deletingLastPathComponent()
+        .appendingPathComponent("Inputs.bundle")
+
+    guard let inputsBundle = Bundle(url: bundleURL),
+          let fileURL = inputsBundle.url(
+              forResource: file,
+              withExtension: "txt",
+              subdirectory: "Resources"
+          ) else {
+        fatalError("Unable to find \(file).txt in Inputs.bundle")
+    }
+
+    do {
+        return try String(contentsOf: fileURL, encoding: .utf8)
+    } catch {
+        fatalError("Unable to read \(fileURL.path): \(error)")
+    }
 }

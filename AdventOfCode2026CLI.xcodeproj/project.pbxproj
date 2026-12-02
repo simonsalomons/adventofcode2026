@@ -39,10 +39,10 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		F405397130BEF4C90062F249 /* Exceptions for "AdventOfCode2026CLI" folder in "Inputs" target */ = {
+		F405419030C008D00062F249 /* Exceptions for "AdventOfCode2026CLI" folder in "Inputs" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				Resources/input1.txt,
+				Resources,
 			);
 			target = F496BE9F2D036EA200D56C51 /* Inputs */;
 		};
@@ -52,7 +52,10 @@
 		F496BE822D036ADB00D56C51 /* AdventOfCode2026CLI */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				F405397130BEF4C90062F249 /* Exceptions for "AdventOfCode2026CLI" folder in "Inputs" target */,
+				F405419030C008D00062F249 /* Exceptions for "AdventOfCode2026CLI" folder in "Inputs" target */,
+			);
+			explicitFolders = (
+				Resources,
 			);
 			path = AdventOfCode2026CLI;
 			sourceTree = "<group>";
