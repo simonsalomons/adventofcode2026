@@ -7,33 +7,47 @@
 
 import Foundation
 
-private let colors = "roygbv".map({ $0 })
+private let colors = Array("roygbv")
 
 func day2() {
 
     let input = content(file: "input2").trimmingCharacters(in: .whitespacesAndNewlines)
 
-    let answer1 = getDistance(for: input)
+    var answer1 = 0
+    var index = 0
+    var counts = Array(repeating: 0, count: colors.count)
+
+    for c in input {
+        let (distance, nextIndex) = getDistanceAndNextIndex(from: index, to: c)
+        answer1 += distance
+        index = nextIndex
+        counts[nextIndex] += 1
+    }
     print(answer1) // 3529
 
-    let grouped = Dictionary(grouping: input, by: \.self)
-    let sortedInput = "rbvgyo".compactMap({ grouped[$0].map({ String($0) }) }).joined()
+    var answer2 = 0
+    index = 0
 
-    let answer2 = getDistance(for: sortedInput)
-    print(answer2) // 5815
-}
+    // rvbgyo is always the ideal order to maximize the distance
+    for c in "rvbgyo" {
+        let (addedDistance, nextIndex) = getDistanceAndNextIndex(from: index, to: c)
 
-private func getDistance(for input: String) -> Int {
-    var distance = 0
-    var index = 0
-    for c in input {
-        let nextIndex = colors.firstIndex(of: c)!
-        if nextIndex > index {
-            distance += nextIndex - index
-        } else {
-            distance += 6 - (index - nextIndex)
-        }
+        let count = counts[nextIndex]
+        guard count > 0 else { continue }
+
+        answer2 += addedDistance
+        answer2 += (count - 1) * 6
         index = nextIndex
     }
-    return distance
+    print(answer2) // 5815
+
+}
+
+private func getDistanceAndNextIndex(from index: Int, to character: Character) -> (distance: Int, nextIndex: Int) {
+    let nextIndex = colors.firstIndex(of: character)!
+    if nextIndex > index {
+        return (distance: nextIndex - index, nextIndex: nextIndex)
+    } else {
+        return (distance: 6 - (index - nextIndex), nextIndex: nextIndex)
+    }
 }
